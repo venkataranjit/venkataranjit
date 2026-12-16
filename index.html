@@ -1,1780 +1,656 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <title>
-      :: Venkata Ranjit Tholupuluri - Senior UI/UX &amp; React Developer ::
-    </title>
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, maximum-scale=1"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Senior UI/UX Designer and Front-End React Developer with 12+ years of experience"
+      content="Venkata Ranjit Tholupuluri — Senior UI/UX Designer and Front-End React Developer."
     />
     <meta
       name="keywords"
-      content="Next.js, React, Redux, Javascript, HTML5, CSS3, Jquery, Bootstrap, Tailwindcss, Material UI, responsive, portfolio, resume, Emmet, Git, GitHub, Figma, Claude, Figma MCP, AI-assisted engineering, agentic workflows, Adobe XD, Photoshop, Illustrator, VS Code, Axios, RESTful API, GraphQL"
+      content="Venkata Ranjit, UI/UX Designer, React Developer, Next.js, Redux, Figma, Claude AI, Figma MCP"
     />
-    <meta name="author" content="Venkata Ranjit Tholupuluri" />
-    <link rel="shortcut icon" href="img/favicon.ico" />
-
-    <link rel="stylesheet" href="css/reset.css" type="text/css" />
-    <link rel="stylesheet" href="css/bootstrap-grid.min.css" type="text/css" />
-    <link rel="stylesheet" href="css/animations.css" type="text/css" />
-    <link rel="stylesheet" href="css/perfect-scrollbar.css" type="text/css" />
-    <link rel="stylesheet" href="css/owl.carousel.css" type="text/css" />
-    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css" />
-    <link rel="stylesheet" href="css/style.css" type="text/css" />
+    <meta name="theme-color" content="#090d16" />
+    <title>Venkata Ranjit — Design × Code</title>
+    <link rel="icon" href="img/favicon.ico" />
+    <link rel="stylesheet" href="css/redesign.css" />
   </head>
-
   <body>
-    <!-- Loading animation -->
-    <div class="preloader">
-      <div class="preloader-animation">
-        <div class="preloader-spinner"></div>
-      </div>
-    </div>
-    <!-- /Loading animation -->
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="page">
-      <div class="page-content">
-        <header id="site_header" class="header mobile-menu-hide">
-          <div class="header-content">
-            <div class="header-photo">
-              <img src="img/main_photo.jpg" alt="Venkata Ranjit" />
+    <main id="main">
+      <section class="hero" id="home" aria-label="Design and code portfolio">
+        <div class="hero-left" aria-hidden="true"></div>
+        <div class="hero-right" aria-hidden="true"></div>
+
+        <div class="mobile-mode" aria-label="Choose hero mode">
+          <button
+            type="button"
+            class="mode-tab active"
+            data-mobile-mode="design"
+          >
+            Design Craft
+          </button>
+          <button type="button" class="mode-tab" data-mobile-mode="code">
+            React &amp; AI Code
+          </button>
+        </div>
+
+        <div class="hero-header">
+          <!-- <a class="brand" href="#home" aria-label="Venkata Ranjit home">
+            <span class="brand-mark">VR</span>
+            <span>Venkata Ranjit</span>
+          </a> -->
+          <p></p>
+          <span class="availability"><i></i> Available for Work</span>
+        </div>
+
+        <div class="hero-artboard" aria-hidden="true">
+          <div class="artboard-grid"></div>
+          <article class="artboard-card figma-card">
+            <div class="mini-toolbar"><i></i><i></i><i></i></div>
+            <div class="wireframe">
+              <div class="wire-frame">
+                <div class="wire-top"></div>
+                <div class="wire-copy"></div>
+                <div class="wire-copy short"></div>
+              </div>
+              <div class="wire-frame selected">
+                <span class="handle tl"></span><span class="handle tr"></span>
+                <div class="wire-top"></div>
+                <div class="wire-copy"></div>
+                <div class="wire-copy short"></div>
+              </div>
+              <div class="wire-frame">
+                <div class="wire-top"></div>
+                <div class="wire-copy"></div>
+                <div class="wire-copy short"></div>
+              </div>
             </div>
-            <div class="header-titles">
-              <h2>Venkata Ranjit Tholupuluri</h2>
-              <h4 style="font-size: 16px">
-                Senior UI/UX Designer &amp; Front-End React Developer
-              </h4>
-            </div>
-          </div>
+          </article>
+          <article class="token-card">
+            <strong>DESIGN TOKENS</strong>
+            <div class="swatches"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="token-line"></div>
+            <div class="token-line short"></div>
+            <span class="wcag-badge">WCAG AA</span>
+          </article>
+          <article class="code-card">
+            <div class="code-dots"><i></i><i></i><i></i></div>
+            <pre><code><span class="code-pink">export</span> <span class="code-blue">function</span> <span class="code-yellow">Portfolio</span>() {
+  <span class="code-blue">const</span> skills = [<span class="code-green">'React'</span>, <span class="code-green">'AI'</span>];
+  <span class="code-pink">return</span> <span class="code-green">&lt;Experience /&gt;</span>;
+}</code></pre>
+          </article>
+        </div>
 
-          <ul class="main-menu">
-            <li class="active">
-              <a href="#home" class="nav-anim">
-                <span class="menu-icon lnr lnr-home"></span>
-                <span class="link-text">Home</span>
-              </a>
-            </li>
-            <li>
-              <a href="#about-me" class="nav-anim">
-                <span class="menu-icon lnr lnr-user"></span>
-                <span class="link-text">About Me</span>
-              </a>
-            </li>
-            <li>
-              <a href="#career" class="nav-anim">
-                <span class="menu-icon lnr lnr-briefcase"></span>
-                <span class="link-text">Career</span>
-              </a>
-            </li>
-            <li>
-              <a href="#portfolio" class="nav-anim">
-                <span class="menu-icon lnr lnr-book"></span>
-                <span class="link-text">Portfolio</span>
-              </a>
-            </li>
-            <!-- <li>
-              <a href="#hire-me" class="nav-anim">
-                <span class="menu-icon lnr lnr-checkmark-circle"></span>
-                <span class="link-text">Hire Me</span>
-              </a>
-            </li> -->
-            <li>
-              <a href="#contact" class="nav-anim">
-                <span class="menu-icon lnr lnr-envelope"></span>
-                <span class="link-text">Contact</span>
-              </a>
-            </li>
-          </ul>
-          <br />
-          <div class="social-links">
-            <ul>
-              <li>
-                <a href="https://github.com/venkataranjit" target="_blank"
-                  ><i class="fab fa-github"></i
-                ></a>
-              </li>
-              <li>
-                <a href="https://linkedin.com/in/venkataranjit" target="_blank"
-                  ><i class="fab fa-linkedin-in"></i
-                ></a>
-              </li>
-            </ul>
-          </div>
+        <div class="hero-title-wrap">
+          <h1>
+            <span class="title-left">VENKATA RANJIT T</span>
+            <span class="title-right">VENKATA RANJIT T</span>
+          </h1>
+          <p class="hero-caption">
+            Senior UI/UX Designer &amp; Front-End React Developer
+          </p>
+        </div>
 
-          <div class="header-buttons">
-            <a
-              href="./resume/resume.pdf"
-              target="_blank"
-              class="btn btn-primary"
-              >Download CV</a
-            >
+        <button
+          class="split-handle"
+          type="button"
+          role="slider"
+          aria-label="Adjust design and code split"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="50"
+        >
+          <span>&lt; DESIGN × CODE &gt;</span>
+        </button>
+      </section>
+
+      <section class="metrics" aria-label="Career impact">
+        <article>
+          <strong>12+</strong><span>Years</span
+          ><small>UI/UX &amp; Front-End Craft</small>
+        </article>
+        <article>
+          <strong>3+</strong><span>Years</span
+          ><small>React, Next.js &amp; Redux</small>
+        </article>
+        <article>
+          <strong>~90%</strong><span>Fidelity</span
+          ><small>Autonomous AI Agent</small>
+        </article>
+        <article>
+          <strong>Millions</strong><span>Served</span
+          ><small>OTT &amp; Statewide Platforms</small>
+        </article>
+      </section>
+
+      <section class="profile-summary" aria-labelledby="profile-summary-title">
+        <div class="profile-summary-heading">
+          <span class="eyebrow">PROFILE</span>
+          <h2 id="profile-summary-title">Professional Summary</h2>
+        </div>
+        <p>
+          Senior UI/UX Designer &amp; Front-End React Developer with 12+ years
+          of experience crafting user-centric digital products and 3+ years of
+          specialized front-end engineering experience in React, Next.js and
+          Redux. Proven track record translating complex enterprise OTT,
+          subscription, and high-scale government platforms into accessible,
+          high-performance web applications backed by Node.js/Express.js API
+          proxy (BFF) architectures. Leverages modern AI-assisted engineering
+          and custom agentic workflows (Claude figma-to-ui agent skill, GitHub
+          Copilot, Google Gemini, Antigravity) alongside Figma design systems to
+          accelerate prototyping, component architecture, and production code
+          delivery.
+        </p>
+      </section>
+
+      <section class="section shell" id="ai-agent">
+        <header class="section-heading">
+          <div>
+            <span class="eyebrow">FLAGSHIP SYSTEM</span>
+            <h2>figma-to-ui <em>&amp; ui-skill</em></h2>
           </div>
+          <a
+            class="button button-dark"
+            href="https://github.com/venkataranjit/figma-to-code-claude-agent"
+            target="_blank"
+            rel="noreferrer"
+          >
+            View Source on GitHub <span aria-hidden="true">↗</span>
+          </a>
         </header>
 
-        <!-- Mobile Navigation -->
-        <div class="menu-toggle">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <!-- End Mobile Navigation -->
-
-        <!-- Arrows Nav -->
-        <div class="lmpixels-arrows-nav">
-          <div class="color-wrapper">
-            <input
-              type="color"
-              id="colorPicker"
-              class="color-input"
-              oninput="updateColor(this.value)"
-            />
-            <div class="color-display fa-spin"></div>
-          </div>
-          <div class="defaultColor" onclick="defaultColor()"></div>
-          <div class="lmpixels-arrow-right">
-            <i class="lnr lnr-chevron-right"></i>
-          </div>
-          <div class="lmpixels-arrow-left">
-            <i class="lnr lnr-chevron-left"></i>
-          </div>
-        </div>
-        <!-- End Arrows Nav -->
-
-        <div class="content-area">
-          <div class="animated-sections">
-            <!-- Home Subpage -->
-            <section data-id="home" class="animated-section start-page">
-              <div class="section-content vcentered">
-                <div class="row">
-                  <div class="col-sm-12 col-md-12 col-lg-12">
-                    <div class="title-block">
-                      <h2>Venkata Ranjit T</h2>
-                      <div class="owl-carousel text-rotation">
-                        <div class="item">
-                          <div class="sp-subtitle">
-                            Senior UI/UX Designer &amp; Front-End React
-                            Developer
-                          </div>
-                        </div>
-                      </div>
-                      <p style="margin-top: 30px">
-                        Senior UI/UX Designer &amp; Front-End React Developer
-                        with 12+ years of experience crafting user-centric
-                        digital products and 3+ years of React, Next.js and
-                        Redux expertise. I translate enterprise OTT,
-                        subscription and high-scale government platforms into
-                        accessible, high-performance applications using modern
-                        React architecture, Node.js/Express.js API proxies and
-                        Figma design systems. I leverage modern AI-assisted
-                        engineering and custom agentic workflows to accelerate
-                        prototyping, component architecture and production
-                        delivery.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-            <!-- End of Home Subpage -->
-
-            <!-- About Me Subpage -->
-            <section data-id="about-me" class="animated-section">
-              <div class="page-title">
-                <h2>About <span>Me</span></h2>
-              </div>
-
-              <div class="section-content">
-                <div class="row">
-                  <!-- Contact Info -->
-                  <div class="col-xs-12 col-sm-7">
-                    <!-- Personal Information -->
-                    <div class="block-title">
-                      <h3>Education</h3>
-                    </div>
-
-                    <div class="timeline timeline-second-style clearfix">
-                      <div class="timeline-item clearfix">
-                        <div class="left-part">
-                          <h5 class="item-period">2008 - 2011</h5>
-                          <span class="item-company"
-                            >JNTU Kakinada University</span
-                          >
-                        </div>
-                        <div class="divider"></div>
-                        <div class="right-part">
-                          <h4 class="item-title">
-                            Master of Computer Applications
-                          </h4>
-                          <p>Post Graduated with an 82% overall score.</p>
-                        </div>
-                      </div>
-
-                      <div class="timeline-item clearfix">
-                        <div class="left-part">
-                          <h5 class="item-period">2005 - 2008</h5>
-                          <span class="item-company"
-                            >Acharya Nagarjuna University</span
-                          >
-                        </div>
-                        <div class="divider"></div>
-                        <div class="right-part">
-                          <h4 class="item-title">
-                            Bachelor of Science in Computer Science
-                          </h4>
-                          <p>Graduated with a 70% overall score.</p>
-                        </div>
-                      </div>
-                      <div class="timeline-item clearfix">
-                        <div class="left-part">
-                          <h5 class="item-period">2003 - 2005</h5>
-                          <span class="item-company">Care Junior College</span>
-                        </div>
-                        <div class="divider"></div>
-                        <div class="right-part">
-                          <h4 class="item-title">Intermediate</h4>
-                          <p>Completed with a 68% overall score.</p>
-                        </div>
-                      </div>
-                      <div class="timeline-item clearfix">
-                        <div class="left-part">
-                          <h5 class="item-period">2002 - 2003</h5>
-                          <span class="item-company"
-                            >Secondary School Education</span
-                          >
-                        </div>
-                        <div class="divider"></div>
-                        <div class="right-part">
-                          <h4 class="item-title">
-                            Santi English Medium School
-                          </h4>
-                          <p>Achieved a 65% score.</p>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="white-space-30"></div>
-                    <!-- Services -->
-
-                    <!-- Services -->
-                    <div class="row">
-                      <div class="col-xs-12 col-sm-12">
-                        <div class="block-title">
-                          <h3>Strengths <span></span></h3>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="row">
-                      <div class="col-xs-12 col-sm-12">
-                        <div class="info-list">
-                          <ul>
-                            <li>
-                              <span class="title">Quick Learner :</span>
-                              <span class="value"
-                                >Adapt quickly to new technologies and
-                                methodologies.</span
-                              >
-                            </li>
-
-                            <li>
-                              <span class="title">Hardworking :</span>
-                              <span class="value"
-                                >Committed to delivering high-quality work and
-                                meeting deadlines.</span
-                              >
-                            </li>
-
-                            <li>
-                              <span class="title">Creative Ability :</span>
-                              <span class="value"
-                                >Skilled in creating innovative solutions and
-                                designs.</span
-                              >
-                            </li>
-                            <li>
-                              <span class="title">Multi-Tasking :</span>
-                              <span class="value"
-                                >Efficiently handle multiple projects and
-                                responsibilities simultaneously.</span
-                              >
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- End of Services -->
-                    <div class="white-space-30"></div>
-                    <!-- Services -->
-                    <div class="row">
-                      <div class="col-xs-12 col-sm-12">
-                        <div class="block-title">
-                          <h3>Hobbies <span></span></h3>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="row">
-                      <div class="col-xs-12 col-sm-12">
-                        <div class="info-list">
-                          <ul>
-                            <li>
-                              <span class="title">Playing Chess :</span>
-                              <span class="value"
-                                >Enjoy strategizing and honing problem-solving
-                                skills.</span
-                              >
-                            </li>
-
-                            <li>
-                              <span class="title">Reading News :</span>
-                              <span class="value"
-                                >Stay informed about current events and trends
-                                in technology.</span
-                              >
-                            </li>
-
-                            <li>
-                              <span class="title">Web Surfing :</span>
-                              <span class="value"
-                                >Passionate about exploring new technologies and
-                                web trends.</span
-                              >
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- End of Services -->
-
-                    <!-- End of Services -->
-                    <div class="white-space-30"></div>
-                    <!-- Services -->
-
-                    <!-- End of Services -->
-
-                    <div class="white-space-30"></div>
-                  </div>
-                  <div class="col-xs-12 col-sm-5">
-                    <div class="row">
-                      <div class="col-xs-12 col-sm-12">
-                        <div class="block-title">
-                          <h3>Professional <span>Profile</span></h3>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="row">
-                      <div class="col-xs-12 col-sm-12">
-                        <div class="info-list">
-                          <ul>
-                            <li>
-                              <span class="title">Role :</span>
-                              <span class="value"
-                                >Senior UI/UX &amp; React Developer</span
-                              >
-                            </li>
-                            <li>
-                              <span class="title">Experience :</span>
-                              <span class="value">12+ years</span>
-                            </li>
-                            <li>
-                              <span class="title">Location :</span>
-                              <span class="value"
-                                >Hyderabad, Telangana, India</span
-                              >
-                            </li>
-                            <li>
-                              <span class="title">Specializations :</span>
-                              <span class="value"
-                                >UI/UX, React, Next.js, Redux, AI-assisted
-                                &amp; agentic workflows</span
-                              >
-                            </li>
-                          </ul>
-                        </div>
-                        <div class="white-space-30"></div>
-                        <!-- Services -->
-                        <div class="row">
-                          <div class="col-xs-12 col-sm-12">
-                            <div class="block-title">
-                              <h3>Languages <span>Known</span></h3>
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="row">
-                          <div class="col-xs-12 col-sm-12">
-                            <div class="info-list">
-                              <ul>
-                                <li>
-                                  <span class="value"
-                                    >English, Hindi, Telugu</span
-                                  >
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- End of Personal Information -->
-                  </div>
-                </div>
-              </div>
-            </section>
-            <!-- End of About Me Subpage -->
-
-            <!-- Resume Subpage -->
-            <section data-id="career" class="animated-section">
-              <div class="page-title">
-                <h2>Career <span>Summary</span></h2>
-              </div>
-
-              <div class="section-content">
-                <div class="row">
-                  <div class="col-xs-12 col-sm-7">
-                    <div class="row">
-                      <div class="col-xs-12 col-sm-12 justifycontent">
-                        <div class="block-title">
-                          <h3>Employement</h3>
-                        </div>
-
-                        <div class="timeline timeline-second-style clearfix">
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2025 - Present</h5>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Evergent Technologies</h4>
-                              <p>
-                                Senior UI/UX Designer &amp; Front-End Developer
-                                (React)
-                              </p>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2016 - 2025</h5>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">
-                                APTOnline Limited (Joint Venture of TCS)
-                              </h4>
-                              <p>Front-End Developer &amp; UI/UX Designer</p>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2015 - 2016</h5>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Roopa Soft LLP</h4>
-                              <p>UI Developer</p>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2014 - 2015</h5>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">
-                                Interactive Data System
-                              </h4>
-                              <p>Web Designer</p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-
-                      <div class="col-xs-12 col-sm-12 justifycontent">
-                        <div class="white-space-30"></div>
-                        <p>
-                          Senior UI/UX Designer &amp; Front-End React Developer
-                          with 12+ years of experience crafting user-centric
-                          digital products and 3+ years of specialized front-end
-                          engineering in React, Next.js and Redux. Proven track
-                          record translating enterprise OTT, subscription and
-                          high-scale government platforms into accessible,
-                          high-performance applications backed by Node.js and
-                          Express.js API proxy architectures.
-                        </p>
-                        <div class="info-list">
-                          <ul>
-                            <li>
-                              <span class="title"
-                                >React &amp; Redux Specialist :</span
-                              >
-                              <span class="value"
-                                >Build modular, reusable React interfaces and
-                                manage centralized subscription and customer
-                                workflows with Redux Toolkit.</span
-                              >
-                            </li>
-                            <li>
-                              <span class="title"
-                                >UI/UX &amp; Accessibility :</span
-                              >
-                              <span class="value"
-                                >Translate Figma specifications into
-                                pixel-accurate, responsive and WCAG-compliant
-                                interfaces using design systems, reusable
-                                components and usability-focused
-                                workflows.</span
-                              >
-                            </li>
-                            <li>
-                              <span class="title"
-                                >Enterprise BFF Architecture :</span
-                              >
-                              <span class="value"
-                                >Architect Node.js and Express.js API proxy
-                                layers that centralize authentication, request
-                                routing and payload transformation for React
-                                applications.</span
-                              >
-                            </li>
-                            <li>
-                              <span class="title"
-                                >AI-Assisted Engineering :</span
-                              >
-                              <span class="value"
-                                >Use Claude with custom figma-to-ui agent skills
-                                and Figma MCP, GitHub Copilot, Google Gemini
-                                and Antigravity for responsive MUI/SCSS
-                                scaffolding, visual diff QA, refactoring and
-                                edge-case validation.</span
-                              >
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Skills & Certificates -->
-                  <div class="col-xs-12 col-sm-5">
-                    <!-- Coding Skills -->
-                    <div class="block-title">
-                      <h3>Skills & <span>Expertise</span></h3>
-                    </div>
-                    <div class="block-title block-titlem0">
-                      <h4>Front-End Technologies</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>React</li>
-                      <li>Next.js</li>
-                      <li>JavaScript (ES6+)</li>
-                      <li>TypeScript</li>
-                      <li>HTML5</li>
-                      <li>CSS3</li>
-                      <li>jQuery</li>
-                    </ul>
-                    <!-- End of Knowledges -->
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>APIs & Data Handling</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>RESTful API</li>
-                      <li>Axios</li>
-                      <li>Strapi</li>
-                      <li>GraphQL</li>
-                      <li>Node.js</li>
-                      <li>Express.js</li>
-                    </ul>
-
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>AI-Assisted Workflows</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>Claude</li>
-                      <li>Figma MCP</li>
-                      <li>GitHub Copilot</li>
-                      <li>Google Gemini</li>
-                      <li>Antigravity</li>
-                      <li>SCSS/BEM</li>
-                      <li>Visual Diff QA</li>
-                    </ul>
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>UI Frameworks</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>Bootstrap 5</li>
-                      <li>React Bootstrap</li>
-                      <li>Tailwind CSS</li>
-                      <li>Material UI</li>
-                    </ul>
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>Styling & Preprocessors</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>SASS</li>
-                      <li>CSS 3</li>
-                    </ul>
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>Development Tools & Platforms</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>npm</li>
-                      <li>Git</li>
-                      <li>GitHub</li>
-                      <li>Emmet</li>
-                      <li>Visual Studio Code</li>
-                      <li>Sublime Text</li>
-                      <li>MS Office</li>
-                    </ul>
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>Design & Prototyping</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>Figma</li>
-                      <li>FigJam</li>
-                      <li>Adobe XD</li>
-                      <li>Photoshop</li>
-                      <li>Illustrator</li>
-                      <li>Design Systems</li>
-                      <li>Wireframing</li>
-                      <li>Accessibility (WCAG)</li>
-                    </ul>
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>State Management & Form Handling</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>Redux</li>
-                      <li>Redux Toolkit</li>
-                      <li>Formik</li>
-                    </ul>
-
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>Routing & Testing</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>React-Router-Dom</li>
-                      <li>Jest</li>
-                    </ul>
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>Animations & Motion UI</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>Framer-Motion</li>
-                    </ul>
-
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>Code Quality & Linting</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>ESLint</li>
-                    </ul>
-
-                    <div class="white-space-20"></div>
-                    <div class="block-title block-titlem0">
-                      <h4>Other Skills</h4>
-                    </div>
-
-                    <ul class="knowledges">
-                      <li>Responsive Web Design</li>
-                      <li>Mobile App Design</li>
-                      <li>Cross-Browser Compatibility</li>
-                      <li>API Integration</li>
-                    </ul>
-                  </div>
-                  <!-- End of Skills & Certificates -->
-                </div>
-
-                <div class="white-space-50"></div>
-              </div>
-            </section>
-            <!-- End of Resume Subpage -->
-
-            <!-- Portfolio Subpage -->
-            <section data-id="portfolio" class="animated-section">
-              <div class="page-title">
-                <h2>Portfolio</h2>
-              </div>
-
-              <div class="section-content">
-                <div class="row">
-                  <div class="col-xs-12 col-sm-12">
-                    <!-- Portfolio Content -->
-                    <div class="portfolio-content">
-                      <ul class="portfolio-filters">
-                        <li class="active">
-                          <a
-                            class="filter btn btn-sm btn-link"
-                            data-group="category_all"
-                            >Complete Portfolio</a
-                          >
-                        </li>
-                        <li>
-                          <a
-                            class="filter btn btn-sm btn-link"
-                            data-group="category_detailed"
-                            >Detailed Projects</a
-                          >
-                        </li>
-                        <li>
-                          <a
-                            class="filter btn btn-sm btn-link"
-                            data-group="category_mockups"
-                            >Mockups</a
-                          >
-                        </li>
-                        <li>
-                          <a
-                            class="filter btn btn-sm btn-link"
-                            data-group="category_print"
-                            >Print Design</a
-                          >
-                        </li>
-                      </ul>
-
-                      <!-- Portfolio Grid -->
-                      <div class="portfolio-grid three-columns">
-                        <figure
-                          class="item standard"
-                          data-groups='["category_all", "category_detailed"]'
-                        >
-                          <div class="portfolio-item-img">
-                            <img
-                              src="img/portfolio/projects/u11.jpg"
-                              alt="Figma-to-UI autonomous design-to-code agent"
-                              title=""
-                            />
-                            <a
-                              href="https://github.com/venkataranjit/figma-to-code-claude-agent"
-                              target="_blank"
-                            ></a>
-                          </div>
-                          <i class="far fa-file-alt"></i>
-                          <h4 class="name">Figma-to-UI Agent Skill</h4>
-                          <span class="category"
-                            >Claude AI / Figma MCP / React / MUI</span
-                          >
-                        </figure>
-
-                        <figure
-                          class="item standard"
-                          data-groups='["category_all", "category_detailed"]'
-                        >
-                          <div class="portfolio-item-img">
-                            <img
-                              src="img/portfolio/projects/u2.jpg"
-                              alt="Project"
-                              title=""
-                            />
-                            <a
-                              href="ntrbharosa.html"
-                              class="ajax-page-load"
-                            ></a>
-                          </div>
-                          <i class="far fa-file-alt"></i>
-                          <h4 class="name">NTR Bharosa</h4>
-                          <span class="category">Detailed Project</span>
-                        </figure>
-
-                        <figure
-                          class="item lbimage"
-                          data-groups='["category_all", "category_mockups"]'
-                        >
-                          <div class="portfolio-item-img">
-                            <img
-                              src="img/portfolio/mockup.jpg"
-                              alt="Mockup1"
-                              title=""
-                            />
-                            <a href="mockups.html" class="ajax-page-load"></a>
-                          </div>
-
-                          <i class="far fa-image"></i>
-                          <h4 class="name">Mockups</h4>
-                          <span class="category">Mockups</span>
-                        </figure>
-
-                        <figure
-                          class="item lbimage"
-                          data-groups='["category_all", "category_mockups"]'
-                        >
-                          <div class="portfolio-item-img">
-                            <img
-                              src="img/portfolio/print.jpg"
-                              alt="Print Designs"
-                              title=""
-                            />
-                            <a href="print.html" class="ajax-page-load"></a>
-                          </div>
-
-                          <i class="far fa-image"></i>
-                          <h4 class="name">Print Designs</h4>
-                          <span class="category">Print Designs</span>
-                        </figure>
-                        <figure
-                          class="item standard"
-                          data-groups='["category_all", "category_detailed"]'
-                        >
-                          <div class="portfolio-item-img">
-                            <img
-                              src="img/portfolio/projects/u1.jpg"
-                              alt="Project"
-                              title=""
-                            />
-                            <a href="aptonline.html" class="ajax-page-load"></a>
-                          </div>
-                          <i class="far fa-file-alt"></i>
-                          <h4 class="name">APTOnline</h4>
-                          <span class="category">Detailed Project</span>
-                        </figure>
-
-                        <figure
-                          class="item standard"
-                          data-groups='["category_all", "category_detailed"]'
-                        >
-                          <div class="portfolio-item-img">
-                            <img
-                              src="img/portfolio/projects/u7.jpg"
-                              alt="Project"
-                              title=""
-                            />
-                            <a
-                              href="dalitbandhu.html"
-                              class="ajax-page-load"
-                            ></a>
-                          </div>
-                          <i class="far fa-file-alt"></i>
-                          <h4 class="name">Dalit Bandhu</h4>
-                          <span class="category">Detailed Project</span>
-                        </figure>
-                        <figure
-                          class="item standard"
-                          data-groups='["category_all", "category_detailed"]'
-                        >
-                          <div class="portfolio-item-img">
-                            <img
-                              src="img/portfolio/projects/u3.jpg"
-                              alt="Project"
-                              title=""
-                            />
-                            <a href="apsbcl.html" class="ajax-page-load"></a>
-                          </div>
-                          <i class="far fa-file-alt"></i>
-                          <h4 class="name">APSBCL</h4>
-                          <span class="category">Detailed Project</span>
-                        </figure>
-                        <figure
-                          class="item standard"
-                          data-groups='["category_all", "category_detailed"]'
-                        >
-                          <div class="portfolio-item-img">
-                            <img
-                              src="img/portfolio/projects.jpg"
-                              alt="Project"
-                              title=""
-                            />
-                            <a
-                              href="otherprojects.html"
-                              class="ajax-page-load"
-                            ></a>
-                          </div>
-                          <i class="far fa-file-alt"></i>
-                          <h4 class="name">Other Projects</h4>
-                          <span class="category">Detailed Project</span>
-                        </figure>
-                      </div>
-                    </div>
-                    <!-- End of Portfolio Content -->
-                  </div>
-                </div>
-              </div>
-            </section>
-            <!-- End of Portfolio Subpage -->
-
-            <!-- Hire Me Subpage -->
-            <section data-id="hire-me" class="animated-section">
-              <div class="page-title">
-                <h2>Hire <span>Me</span></h2>
-              </div>
-              <div class="info-list">
-                <ul>
-                  <li>
-                    Hi, I'm <b>Ranjit</b> – a passionate Front-End Developer and
-                    UI Designer with a strong eye for detail and creativity.
-                  </li>
-                  <li>
-                    I specialize in building
-                    <b>responsive, user-friendly websites</b> using
-                    <b>HTML5, CSS3, JavaScript, React,</b> and
-                    <b>modern UI frameworks like Bootstrap, Tailwind CSS,</b>
-                    and
-                    <b>Material UI.</b>
-                  </li>
-
-                  <li>
-                    As a designer, I also work with tools like
-                    <b>Photoshop, Figma, Adobe XD,</b> and <b>Illustrator</b> to
-                    craft clean and engaging interfaces. Whether you need a
-                    pixel-perfect web app or a stunning UI/UX concept, I bring
-                    both design aesthetics and development expertise to the
-                    table.
-                  </li>
-
-                  <li>
-                    Let's collaborate on your next idea and turn it into a
-                    visually stunning and high-performing digital product.
-                  </li>
-                </ul>
-                <div class="white-space-30"></div>
-                <div class="block-title">
-                  <h3>What I Offer:</h3>
-                </div>
-                <ul class="new-style">
-                  <li>
-                    Responsive website development (HTML, CSS, JavaScript,
-                    React)
-                  </li>
-                  <li>UI/UX design (Figma, Photoshop, Adobe XD)</li>
-                  <li>Web design mockups & prototypes</li>
-                  <li>Landing pages, portfolios, dashboards</li>
-                  <li>Pixel-perfect front-end implementation</li>
-                  <li>API Integration</li>
-                </ul>
-              </div>
-              <div class="section-content">
-                <!-- Contact Form -->
-                <div class="row">
-                  <div class="col-xs-12 col-sm-12">
-                    <div class="block-title">
-                      <br />
-                      <h3>Book <span>Your Slot</span></h3>
-                    </div>
-
-                    <form id="booking" class="booking-form">
-                      <div class="messages"></div>
-
-                      <div class="controls two-columns">
-                        <div class="fields clearfix">
-                          <div class="left-column">
-                            <div class="form-group form-group-with-icon">
-                              <input
-                                type="text"
-                                name="name"
-                                id="name"
-                                class="form-control"
-                                placeholder=""
-                                required="required"
-                                data-error="Name is required."
-                              />
-                              <label>Full Name</label>
-                              <div class="form-control-border"></div>
-                              <div class="help-block with-errors"></div>
-                            </div>
-
-                            <div class="form-group form-group-with-icon">
-                              <input
-                                id="email"
-                                type="email"
-                                name="email"
-                                class="form-control"
-                                placeholder=""
-                                required="required"
-                                data-error="Valid email is required."
-                              />
-                              <label>Email Address</label>
-                              <div class="form-control-border"></div>
-                              <div class="help-block with-errors"></div>
-                            </div>
-
-                            <div class="form-group form-group-with-icon">
-                              <input
-                                id="mobile"
-                                type="number"
-                                name="mobile"
-                                class="form-control"
-                                placeholder=""
-                                required="required"
-                                data-error="Number is required."
-                              />
-                              <label>Mobile No.</label>
-                              <div class="form-control-border"></div>
-                              <div class="help-block with-errors"></div>
-                            </div>
-                          </div>
-                          <div class="right-column">
-                            <div class="form-group form-group-with-icon">
-                              <input
-                                id="hours"
-                                type="number"
-                                name="hours"
-                                class="form-control"
-                                placeholder=""
-                                required="required"
-                                data-error="Hours is required."
-                              />
-                              <label>Hours</label>
-                              <div class="form-control-border"></div>
-                              <div class="help-block with-errors"></div>
-                            </div>
-                            <div class="form-group form-group-with-icon">
-                              <textarea
-                                id="description"
-                                name="description"
-                                class="form-control"
-                                placeholder=""
-                                rows="4"
-                                required="required"
-                                data-error="Please, Enter Task Description"
-                              ></textarea>
-                              <label>Task Description</label>
-                              <div class="form-control-border"></div>
-                              <div class="help-block with-errors"></div>
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="lm-info-block gray-default">
-                          Your Total Price is<span class="lm-info-block-value"
-                            >0</span
-                          >
-
-                          <span class="lm-info-block-text"
-                            >Note: For Hour 599rs.</span
-                          >
-                        </div>
-                        <input
-                          type="submit"
-                          id="button"
-                          class="button btn-send"
-                          value="Pay"
-                          style="width: 100%"
-                        />
-                      </div>
-                    </form>
-                  </div>
-                  <!-- End of Contact Form -->
-                </div>
-                <div class="white-space-30"></div>
-                <div class="row">
-                  <!-- Contact Info -->
-                  <div class="col-xs-12 col-sm-4">
-                    <div class="lm-info-block gray-default">
-                      <h4>
-                        <a href="#terms-conditions" class="nav-anim"
-                          >Terms and conditions</a
-                        >
-                      </h4>
-                    </div>
-                  </div>
-                  <div class="col-xs-12 col-sm-4">
-                    <div class="lm-info-block gray-default">
-                      <h4>
-                        <a href="#privacy-policy" class="nav-anim"
-                          >Privacy Policy</a
-                        >
-                      </h4>
-                    </div>
-                  </div>
-                  <div class="col-xs-12 col-sm-4">
-                    <div class="lm-info-block gray-default">
-                      <h4>
-                        <a href="#cancellations-refunds" class="nav-anim"
-                          >Cancellations & Refunds
-                        </a>
-                      </h4>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-            <!-- End of Contact Subpage -->
-
-            <!-- Hire Me Subpage -->
-
-            <section data-id="contact" class="animated-section">
-              <div class="page-title">
-                <h2>Contact</h2>
-              </div>
-
-              <div class="section-content">
-                <div class="row">
-                  <!-- Contact Info -->
-                  <div class="col-xs-12 col-sm-4">
-                    <div class="lm-info-block gray-default">
-                      <i class="lnr lnr-map-marker"></i>
-                      <h4>New Mig, BHEL, Hyderabad, Telangana - 502032</h4>
-                      <span class="lm-info-block-value"></span>
-                      <span class="lm-info-block-text"></span>
-                    </div>
-
-                    <div class="lm-info-block gray-default">
-                      <i class="lnr lnr-phone-handset"></i>
-                      <h4>
-                        +91 99661 89948 <br />
-                        +91 95535 00003
-                      </h4>
-
-                      <span class="lm-info-block-value"></span>
-                      <span class="lm-info-block-text"></span>
-                    </div>
-
-                    <div class="lm-info-block gray-default">
-                      <i class="lnr lnr-envelope"></i>
-                      <h4>
-                        <a href="mailto:venkataranjit@live.com">
-                          venkataranjit@live.com
-                        </a>
-                      </h4>
-                      <span class="lm-info-block-value"></span>
-                      <span class="lm-info-block-text"></span>
-                    </div>
-                  </div>
-                  <!-- End of Contact Info -->
-
-                  <!-- Contact Form -->
-                  <div class="col-xs-12 col-sm-8">
-                    <div id="map" class="map">
-                      <div class="lmpixels-map">
-                        <iframe
-                          frameborder="0"
-                          scrolling="no"
-                          marginheight="0"
-                          marginwidth="0"
-                          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.6640819361346!2d78.28647908521845!3d17.475784890588976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcbed30f3f9184b%3A0xd972d940b47abd7b!2sNew%20Mig%20A%20Park!5e0!3m2!1sen!2sin!4v1722165907179!5m2!1sen!2sin"
-                        ></iframe>
-                      </div>
-                    </div>
-                    <div class="block-title">
-                      <h3>Get in <span>Touch</span></h3>
-                    </div>
-
-                    <form id="form" class="contact-form">
-                      <div class="messages"></div>
-
-                      <div class="controls two-columns">
-                        <div class="fields clearfix">
-                          <div class="left-column">
-                            <div class="form-group form-group-with-icon">
-                              <input
-                                type="text"
-                                name="name"
-                                id="name"
-                                class="form-control"
-                                placeholder=""
-                                required="required"
-                                data-error="Name is required."
-                              />
-                              <label>Full Name</label>
-                              <div class="form-control-border"></div>
-                              <div class="help-block with-errors"></div>
-                            </div>
-
-                            <div class="form-group form-group-with-icon">
-                              <input
-                                id="email"
-                                type="email"
-                                name="email"
-                                class="form-control"
-                                placeholder=""
-                                required="required"
-                                data-error="Valid email is required."
-                              />
-                              <label>Email Address</label>
-                              <div class="form-control-border"></div>
-                              <div class="help-block with-errors"></div>
-                            </div>
-
-                            <div class="form-group form-group-with-icon">
-                              <input
-                                id="mobile"
-                                type="number"
-                                name="mobile"
-                                class="form-control"
-                                placeholder=""
-                                required="required"
-                                data-error="Number is required."
-                              />
-                              <label>Mobile No.</label>
-                              <div class="form-control-border"></div>
-                              <div class="help-block with-errors"></div>
-                            </div>
-                          </div>
-                          <div class="right-column">
-                            <div class="form-group form-group-with-icon">
-                              <input
-                                id="subject"
-                                type="text"
-                                name="subject"
-                                class="form-control"
-                                placeholder=""
-                                required="required"
-                                data-error="Subject is required."
-                              />
-                              <label>Subject</label>
-                              <div class="form-control-border"></div>
-                              <div class="help-block with-errors"></div>
-                            </div>
-                            <div class="form-group form-group-with-icon">
-                              <textarea
-                                id="message"
-                                name="message"
-                                class="form-control"
-                                placeholder=""
-                                rows="4"
-                                required="required"
-                                data-error="Please, leave me a message."
-                              ></textarea>
-                              <label>Message</label>
-                              <div class="form-control-border"></div>
-                              <div class="help-block with-errors"></div>
-                            </div>
-                          </div>
-                        </div>
-
-                        <input
-                          type="submit"
-                          id="button"
-                          class="button btn-send"
-                          value="Send Message"
-                          style="width: 100%"
-                        />
-                      </div>
-                    </form>
-                  </div>
-                  <!-- End of Contact Form -->
-                </div>
-              </div>
-            </section>
-            <!-- End of Contact Subpage -->
-
-            <!-- Terms and Conditions Subpage -->
-            <section data-id="terms-conditions" class="animated-section docs">
-              <div class="page-title">
-                <h2>Terms and <span>Conditions</span></h2>
-              </div>
-
-              <div class="section-content">
-                <div class="row">
-                  <div class="col-sm-12">
-                    <div class="info-list">
-                      <ul>
-                        <li>
-                          <span class="value"
-                            >By hiring me through this website and making a
-                            payment via Razorpay, you agree to the
-                            following:</span
-                          >
-                        </li>
-                        <li>
-                          <h5 class="title">Service Scope</h5>
-
-                          <ul class="new-list">
-                            <li>
-                              You are hiring me for part-time hourly freelance
-                              work as a frontend developer or full stack
-                              designer.
-                            </li>
-                            <li>
-                              Scope, deliverables, and timeline will be mutually
-                              agreed before the start.
-                            </li>
-                          </ul>
-                        </li>
-                        <li>
-                          <h5 class="title">Payments</h5>
-
-                          <ul class="new-list">
-                            <li>
-                              Payments are processed via Razorpay and must be
-                              completed before the work begins.
-                            </li>
-                            <li>
-                              Hourly rate and minimum billing time are mentioned
-                              on the booking page.
-                            </li>
-                          </ul>
-                        </li>
-                        <li>
-                          <h5 class="title">Confidentiality</h5>
-                          <ul class="new-list">
-                            <li>
-                              Any project details shared will remain
-                              confidential unless explicitly agreed otherwise.
-                            </li>
-                          </ul>
-                        </li>
-                        <li>
-                          <h5 class="title">Liability</h5>
-                          <ul class="new-list">
-                            <li>
-                              I am not liable for any indirect or consequential
-                              damages arising from the work.
-                            </li>
-                          </ul>
-                        </li>
-                        <li>
-                          <h5 class="title">Contact</h5>
-                          <span class="value"
-                            ><b
-                              >For support or questions, contact:
-                              <a href="mailto:venkataranjit@live.com"
-                                >venkataranjit@live.com</a
-                              >
-                            </b></span
-                          >
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                  <div class="row mt-25">
-                    <div class="col-xs-12 col-sm-4">
-                      <div class="lm-info-block gray-default">
-                        <h4>
-                          <a href="#terms-conditions" class="nav-anim"
-                            >Terms and conditions</a
-                          >
-                        </h4>
-                        <span class="lm-info-block-value"></span>
-                        <span class="lm-info-block-text"></span>
-                      </div>
-                    </div>
-                    <div class="col-xs-12 col-sm-4">
-                      <div class="lm-info-block gray-default">
-                        <h4>
-                          <a href="#privacy-policy" class="nav-anim"
-                            >Privacy Policy</a
-                          >
-                        </h4>
-                        <span class="lm-info-block-value"></span>
-                        <span class="lm-info-block-text"></span>
-                      </div>
-                    </div>
-                    <div class="col-xs-12 col-sm-4">
-                      <div class="lm-info-block gray-default">
-                        <h4>
-                          <a href="#cancellations-refunds" class="nav-anim"
-                            >Cancellations & Refunds
-                          </a>
-                        </h4>
-                        <span class="lm-info-block-value"></span>
-                        <span class="lm-info-block-text"></span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-            <!-- End of Terms and Conditions Policy -->
-
-            <!-- Privacy Policy Subpage -->
-            <section data-id="privacy-policy" class="animated-section docs">
-              <div class="page-title">
-                <h2>Privacy <span>Policy</span></h2>
-              </div>
-
-              <div class="section-content">
-                <div class="row">
-                  <div class="col-sm-12">
-                    <div class="info-list">
-                      <ul>
-                        <li>
-                          <span class="value"
-                            >This website is owned and operated by Venkata
-                            Ranjit Tholupuluri. I respect your privacy and am
-                            committed to protecting any personal information you
-                            share with me.</span
-                          >
-                        </li>
-                        <li>
-                          <h5 class="title">Information Collection</h5>
-                          <span class="value"
-                            ><b
-                              >When you fill out the contact or booking form, I
-                              collect:</b
-                            ></span
-                          >
-                          <ul class="new-list">
-                            <li>Your name</li>
-                            <li>Email address</li>
-                            <li>Project details</li>
-                            <li>Payment-related information via Razorpay</li>
-                          </ul>
-                        </li>
-                        <li>
-                          <h5 class="title">How Your Information is Used</h5>
-                          <span class="value"><b>I use your data to:</b></span>
-                          <ul class="new-list">
-                            <li>Communicate regarding your project</li>
-                            <li>Process payments securely through Razorpay</li>
-                            <li>Improve my services</li>
-                          </ul>
-                        </li>
-                        <li>
-                          <h5 class="title">Third-party Services</h5>
-                          <span class="value"
-                            ><b
-                              >I use Razorpay as a third-party payment gateway.
-                              Razorpay may collect and store payment information
-                              as per their privacy policy.</b
-                            ></span
-                          >
-                        </li>
-                        <li>
-                          <h5 class="title">Cookies</h5>
-                          <span class="value"
-                            ><b
-                              >This site may use cookies for basic analytics and
-                              improving user experience.</b
-                            ></span
-                          >
-                        </li>
-                        <li>
-                          <h5 class="title">Contact</h5>
-                          <span class="value"
-                            ><b
-                              >For any privacy concerns, reach out to me at:
-                              <a href="mailto:venkataranjit@live.com"
-                                >venkataranjit@live.com</a
-                              >
-                            </b></span
-                          >
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                  <div class="row mt-25">
-                    <div class="col-xs-12 col-sm-4">
-                      <div class="lm-info-block gray-default">
-                        <h4>
-                          <a href="#terms-conditions" class="nav-anim"
-                            >Terms and conditions</a
-                          >
-                        </h4>
-                        <span class="lm-info-block-value"></span>
-                        <span class="lm-info-block-text"></span>
-                      </div>
-                    </div>
-                    <div class="col-xs-12 col-sm-4">
-                      <div class="lm-info-block gray-default">
-                        <h4>
-                          <a href="#privacy-policy" class="nav-anim"
-                            >Privacy Policy</a
-                          >
-                        </h4>
-                        <span class="lm-info-block-value"></span>
-                        <span class="lm-info-block-text"></span>
-                      </div>
-                    </div>
-                    <div class="col-xs-12 col-sm-4">
-                      <div class="lm-info-block gray-default">
-                        <h4>
-                          <a href="#cancellations-refunds" class="nav-anim"
-                            >Cancellations & Refunds
-                          </a>
-                        </h4>
-                        <span class="lm-info-block-value"></span>
-                        <span class="lm-info-block-text"></span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-            <!-- End of Privacy Policy -->
-
-            <!-- Cancellations & Refunds Subpage -->
-            <section
-              data-id="cancellations-refunds"
-              class="animated-section docs"
+        <div class="pipeline">
+          <div
+            class="pipeline-tabs"
+            role="tablist"
+            aria-label="Agent pipeline stages"
+          >
+            <button
+              class="pipeline-tab active"
+              role="tab"
+              aria-selected="true"
+              data-stage="0"
             >
-              <div class="page-title">
-                <h2>Cancellations & <span>Refunds</span></h2>
-              </div>
+              <b>01</b><span>Dual-mode input</span>
+            </button>
+            <button
+              class="pipeline-tab"
+              role="tab"
+              aria-selected="false"
+              data-stage="1"
+            >
+              <b>02</b><span>Asset extraction</span>
+            </button>
+            <button
+              class="pipeline-tab"
+              role="tab"
+              aria-selected="false"
+              data-stage="2"
+            >
+              <b>03</b><span>Architecture guards</span>
+            </button>
+            <button
+              class="pipeline-tab"
+              role="tab"
+              aria-selected="false"
+              data-stage="3"
+            >
+              <b>04</b><span>Visual diff QA</span>
+            </button>
+          </div>
 
-              <div class="section-content">
-                <div class="row">
-                  <div class="col-sm-12">
-                    <div class="info-list">
-                      <ul>
-                        <li>
-                          <span class="value"
-                            >I value your time and mine. Here’s how refunds and
-                            cancellations are handled:</span
-                          >
-                        </li>
-                        <li>
-                          <h5 class="title">Cancellations</h5>
-
-                          <ul class="new-list">
-                            <li>
-                              You may cancel a scheduled session up to 24 hours
-                              in advance for a full refund.
-                            </li>
-                            <li>
-                              Late cancellations may not be eligible for a
-                              refund.
-                            </li>
-                          </ul>
-                        </li>
-                        <li>
-                          <h5 class="title">Refunds</h5>
-                          <ul class="new-list">
-                            <li>
-                              If I am unable to complete the work as agreed, a
-                              full or partial refund will be issued based on the
-                              completed portion.
-                            </li>
-                            <li>
-                              Once a session or work begins, payments are
-                              generally non-refundable.
-                            </li>
-                          </ul>
-                        </li>
-                        <li>
-                          <h5 class="title">Disputes</h5>
-                          <span class="value"
-                            ><b
-                              >If you're unhappy with the service, please
-                              contact me directly at
-                              <a href="mailto:venkataranjit@live.com"
-                                >venkataranjit@live.com</a
-                              >
-                              and I’ll do my best to resolve the issue.</b
-                            ></span
-                          >
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                  <div class="row mt-25">
-                    <div class="col-xs-12 col-sm-4">
-                      <div class="lm-info-block gray-default">
-                        <h4>
-                          <a href="#terms-conditions" class="nav-anim"
-                            >Terms and conditions</a
-                          >
-                        </h4>
-                        <span class="lm-info-block-value"></span>
-                        <span class="lm-info-block-text"></span>
-                      </div>
-                    </div>
-                    <div class="col-xs-12 col-sm-4">
-                      <div class="lm-info-block gray-default">
-                        <h4>
-                          <a href="#privacy-policy" class="nav-anim"
-                            >Privacy Policy</a
-                          >
-                        </h4>
-                        <span class="lm-info-block-value"></span>
-                        <span class="lm-info-block-text"></span>
-                      </div>
-                    </div>
-                    <div class="col-xs-12 col-sm-4">
-                      <div class="lm-info-block gray-default">
-                        <h4>
-                          <a href="#cancellations-refunds" class="nav-anim"
-                            >Cancellations & Refunds
-                          </a>
-                        </h4>
-                        <span class="lm-info-block-value"></span>
-                        <span class="lm-info-block-text"></span>
-                      </div>
-                    </div>
-                  </div>
+          <div class="pipeline-stage" aria-live="polite">
+            <div class="pipeline-copy">
+              <span class="stage-number">01 / 04</span>
+              <h3>Start from Figma or a screenshot.</h3>
+              <p>
+                Uses live Figma frames via MCP or standalone screenshots with
+                one natural-language implementation prompt.
+              </p>
+              <code class="prompt"
+                >$ Using figma-to-ui skill, implement "movie inner" screen into
+                app/pages/MovieInner</code
+              >
+            </div>
+            <div class="pipeline-visual input-visual">
+              <div class="browser-window">
+                <div class="browser-bar">
+                  <i></i><i></i><i></i><span>Figma MCP</span>
+                </div>
+                <div class="frame-preview">
+                  <div class="poster"></div>
+                  <div><i></i><i></i><i></i></div>
                 </div>
               </div>
-            </section>
-            <!-- End of Cancellations & Refunds -->
+              <div class="flow-arrow">→</div>
+              <div class="prompt-chip">
+                <b>Claude</b><span>Natural-language prompt</span>
+              </div>
+            </div>
           </div>
         </div>
+      </section>
+
+      <section class="section shell" id="work">
+        <header class="section-heading">
+          <div>
+            <span class="eyebrow">SELECTED PROJECTS</span>
+            <h2>Built for <em>real scale.</em></h2>
+          </div>
+          <p class="section-intro">
+            AI-assisted tooling, enterprise OTT products, and statewide public
+            platforms.
+          </p>
+        </header>
+        <div class="project-filters" aria-label="Filter projects">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="ai">AI &amp; Tooling</button>
+          <button data-filter="ott">Enterprise OTT</button>
+          <button data-filter="gov">GovTech &amp; Systems</button>
+        </div>
+
+        <div class="bento-grid">
+          <article
+            class="project-card featured"
+            data-category="ai"
+            data-project="agent"
+            tabindex="0"
+          >
+            <div class="project-thumb agent-thumb">
+              <div class="mini-flow">
+                <span>Figma</span><b>→</b><span>MCP</span><b>→</b
+                ><span>React</span>
+              </div>
+              <div class="accuracy">~90% <small>Fidelity</small></div>
+            </div>
+            <div class="project-meta">
+              <span>AI &amp; Tooling</span>
+              <h3>figma-to-ui &amp; ui-skill Agent Suite</h3>
+              <p>Claude · Figma MCP · MUI · SCSS BEM</p>
+            </div>
+          </article>
+          <article
+            class="project-card"
+            data-category="ott"
+            data-project="britbox"
+            tabindex="0"
+          >
+            <div class="project-thumb britbox-thumb">
+              <strong>BritBox</strong>
+            </div>
+            <div class="project-meta">
+              <span>Enterprise OTT</span>
+              <h3>BritBox Self-Care &amp; Promotions</h3>
+              <p>React · Redux Toolkit · BFF</p>
+            </div>
+          </article>
+          <article
+            class="project-card"
+            data-category="ott"
+            data-project="viki"
+            tabindex="0"
+          >
+            <div class="project-thumb viki-thumb">
+              <strong>Rakuten Viki</strong>
+            </div>
+            <div class="project-meta">
+              <span>Enterprise OTT</span>
+              <h3>Rakuten Viki UI Revamp</h3>
+              <p>React · MUI · SASS</p>
+            </div>
+          </article>
+          <article
+            class="project-card"
+            data-category="ott"
+            data-project="evcms"
+            tabindex="0"
+          >
+            <div class="project-thumb cms-thumb">
+              <strong>evCMS</strong>
+            </div>
+            <div class="project-meta">
+              <span>Enterprise OTT</span>
+              <h3>evCMS Headless CMS</h3>
+              <p>React · Modular Templates</p>
+            </div>
+          </article>
+          <article
+            class="project-card"
+            data-category="gov"
+            data-project="bharosa"
+            tabindex="0"
+          >
+            <div class="project-thumb">
+              <img src="img/portfolio/projects/u2.jpg" alt="" /><strong
+                >NTR Bharosa</strong
+              >
+            </div>
+            <div class="project-meta">
+              <span>GovTech &amp; Systems</span>
+              <h3>NTR Bharosa Welfare Platform</h3>
+              <p>UI/UX · Responsive Front-End</p>
+            </div>
+          </article>
+          <article
+            class="project-card"
+            data-category="gov"
+            data-project="apsbcl"
+            tabindex="0"
+          >
+            <div class="project-thumb">
+              <img src="img/portfolio/projects/u7.jpg" alt="" /><strong
+                >APSBCL &amp; Dalit Bandhu</strong
+              >
+            </div>
+            <div class="project-meta">
+              <span>GovTech &amp; Systems</span>
+              <h3>Operations Dashboards</h3>
+              <p>Bootstrap · JavaScript · B2C</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section shell" id="skills">
+        <header class="section-heading">
+          <div>
+            <span class="eyebrow">CAPABILITIES</span>
+            <h2>One system.<br /><em>Five disciplines.</em></h2>
+          </div>
+        </header>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span>01</span>
+            <h3>UI/UX &amp; Prototyping</h3>
+            <ul>
+              <li>Figma</li>
+              <li>Adobe XD</li>
+              <li>Design Systems</li>
+              <li>Wireframing</li>
+              <li>User Flows</li>
+              <li>Prototyping</li>
+              <li>Design Tokens</li>
+              <li>WCAG</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <span>02</span>
+            <h3>Front-End Engineering</h3>
+            <ul>
+              <li>React.js</li>
+              <li>Next.js</li>
+              <li>JavaScript ES6+</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>SASS</li>
+              <li>Redux Toolkit</li>
+              <li>Framer Motion</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <span>03</span>
+            <h3>UI Frameworks</h3>
+            <ul>
+              <li>Material UI</li>
+              <li>Bootstrap 5</li>
+              <li>React Bootstrap</li>
+              <li>Tailwind CSS</li>
+              <li>Component Architecture</li>
+              <li>Cross-Browser</li>
+            </ul>
+          </article>
+          <article class="skill-card ai-skill">
+            <span>04</span>
+            <h3>AI &amp; Agentic Tooling</h3>
+            <ul>
+              <li>Claude</li>
+              <li>Figma MCP</li>
+              <li>GitHub Copilot</li>
+              <li>Google Gemini</li>
+              <li>Antigravity</li>
+              <li>Visual Diff QA</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <span>05</span>
+            <h3>APIs &amp; Tooling</h3>
+            <ul>
+              <li>RESTful APIs</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>GraphQL</li>
+              <li>Axios</li>
+              <li>Git &amp; GitHub</li>
+              <li>Webpack</li>
+              <li>VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section shell" id="experience">
+        <header class="section-heading">
+          <div>
+            <span class="eyebrow">CAREER</span>
+            <h2>Experience &amp; <em>education.</em></h2>
+          </div>
+        </header>
+        <div class="timeline">
+          <article>
+            <div class="timeline-date">2025 — Present</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <span>Evergent Technologies · Hyderabad</span>
+              <h3>Senior UI/UX Designer &amp; Front-End Developer (React)</h3>
+              <p>
+                Modular React UI architecture, Node.js/Express.js BFF layers,
+                WCAG MUI/SASS interfaces, Redux Toolkit and Claude agent
+                workflows.
+              </p>
+            </div>
+          </article>
+          <article>
+            <div class="timeline-date">2016 — 2025</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <span>APTOnline Limited · Joint Venture of TCS</span>
+              <h3>Front-End Developer &amp; UI/UX Designer</h3>
+              <p>
+                Statewide platforms for millions of citizens, shared reusable UI
+                libraries, 30% faster screen turnaround and low-bandwidth
+                optimization.
+              </p>
+            </div>
+          </article>
+          <article>
+            <div class="timeline-date">2015 — 2016</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <span>Roopa Soft LLP · Hyderabad</span>
+              <h3>UI Developer</h3>
+              <p>
+                HTML5, CSS3, SASS and JavaScript enterprise interfaces with REST
+                API integrations.
+              </p>
+            </div>
+          </article>
+          <article>
+            <div class="timeline-date">2014 — 2015</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <span>Interactive Data System · Hyderabad</span>
+              <h3>Web Designer</h3>
+              <p>
+                Website layouts, marketing pages and brand visual assets using
+                Photoshop, Illustrator, HTML and CSS.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="education-panel">
+          <div class="education-heading">
+            <div>
+              <span class="eyebrow">EDUCATION</span>
+              <h3>Academic background</h3>
+            </div>
+            <p class="education-languages">
+              <strong>Languages</strong>
+              <span>English · Telugu · Hindi</span>
+            </p>
+          </div>
+          <div class="education-grid">
+            <article class="education-card">
+              <div class="education-card-top">
+                <span class="education-degree">MCA</span>
+                <span class="education-year">2008 — 2011</span>
+              </div>
+              <h4>Master of Computer Applications</h4>
+              <p>JNTU Kakinada University</p>
+              <div class="education-result">
+                <strong>82%</strong><span>Final score</span>
+              </div>
+            </article>
+            <article class="education-card">
+              <div class="education-card-top">
+                <span class="education-degree">B.Sc.</span>
+                <span class="education-year">2005 — 2008</span>
+              </div>
+              <h4>Bachelor of Science in Computer Science</h4>
+              <p>Acharya Nagarjuna University</p>
+              <div class="education-result">
+                <strong>70%</strong><span>Final score</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell contact-section" id="contact">
+        <header class="section-heading">
+          <div>
+            <span class="eyebrow">LET'S CONNECT</span>
+            <h2>Have a product to <em>shape?</em></h2>
+          </div>
+        </header>
+        <div class="contact-grid">
+          <div class="contact-details">
+            <h3>Contact details</h3>
+            <div class="contact-links">
+              <a href="mailto:venkataranjit@live.com"
+                ><span>Email</span><strong>venkataranjit@live.com</strong></a
+              >
+              <a href="tel:+919966189948"
+                ><span>Phone</span><strong>+91 99661 89948</strong></a
+              >
+              <div>
+                <span>Location</span
+                ><strong>Hyderabad, Telangana, India</strong>
+              </div>
+              <button
+                class="copy-email"
+                type="button"
+                data-email="venkataranjit@live.com"
+              >
+                Copy email <span aria-hidden="true">⧉</span>
+              </button>
+            </div>
+          </div>
+          <form class="contact-form" novalidate>
+            <div class="contact-form-heading">
+              <span>START A CONVERSATION</span>
+              <h3>Send a message</h3>
+              <p>
+                Have a question or a product to shape? Send a note and I'll get
+                back to you.
+              </p>
+            </div>
+            <label
+              >Name<input type="text" name="name" autocomplete="name" required
+            /></label>
+            <label
+              >Email<input
+                type="email"
+                name="email"
+                autocomplete="email"
+                required
+            /></label>
+            <label
+              >Message<textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="button button-dark" type="submit">
+              Send Message <span>↗</span>
+            </button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-dock" aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#ai-agent">AI Agent</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <div class="dock-divider"></div>
+      <div class="theme-presets" aria-label="Theme presets">
+        <button type="button" data-theme="design" title="Design light mode">
+          Design
+        </button>
+        <button
+          type="button"
+          data-theme="split"
+          class="active"
+          title="Split mode"
+        >
+          Split
+        </button>
+        <button type="button" data-theme="code" title="Code dark mode">
+          Code
+        </button>
       </div>
-    </div>
+      <a
+        class="resume-button"
+        href="public/resume.pdf"
+        target="_blank"
+        rel="noreferrer"
+        >Resume <span>PDF</span></a
+      >
+      <a
+        class="icon-button"
+        href="https://github.com/venkataranjit"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="GitHub"
+        >GH</a
+      >
+      <a
+        class="icon-button"
+        href="https://linkedin.com/in/venkataranjit"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="LinkedIn"
+        >in</a
+      >
+    </nav>
 
-    <script src="js/jquery-2.1.3.min.js"></script>
-    <script src="js/modernizr.custom.js"></script>
-    <script src="js/animating.js"></script>
+    <aside
+      class="case-drawer"
+      aria-hidden="true"
+      aria-label="Project case study"
+    >
+      <button class="drawer-close" type="button" aria-label="Close case study">
+        ×
+      </button>
+      <div class="drawer-content"></div>
+    </aside>
+    <div class="drawer-backdrop"></div>
 
-    <script src="js/imagesloaded.pkgd.min.js"></script>
-
-    <script src="js/perfect-scrollbar.min.js"></script>
-    <script src="js/jquery.shuffle.min.js"></script>
-    <script src="js/masonry.pkgd.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.magnific-popup.min.js"></script>
-
-    <script src="js/validator.js"></script>
-
-    <script src="js/main.js"></script>
-    <script src="js/key.js"></script>
-    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
-    <script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
-    ></script>
-
-    <script type="text/javascript">
-      emailjs.init("aLXwCpudmjc3uWdPN");
-
-      document
-        .getElementById("form")
-        .addEventListener("submit", function (event) {
-          event.preventDefault();
-          const btn = document.getElementById("button");
-          btn.value = "Sending...";
-
-          emailjs.sendForm("service_9af5roi", "template_igzx04g", this).then(
-            () => {
-              btn.value = "Send Message";
-              this.reset();
-              alert("Message Sent Succesfully");
-            },
-            (err) => {
-              btn.value = "Send Message";
-              alert(JSON.stringify(err));
-            },
-          );
-        });
-
-      function updateColor(color) {
-        document.documentElement.style.setProperty("--primaryColor", color);
-        localStorage.setItem("color", color);
-      }
-      const savedColor = localStorage.getItem("color");
-      if (savedColor) {
-        document.documentElement.style.setProperty(
-          "--primaryColor",
-          savedColor,
-        );
-      } else {
-        defaultColor(); // Set default color if none is saved
-      }
-
-      const defaultColor = () => {
-        const color = "#04b4e0"; // Default color
-        document.documentElement.style.setProperty("--primaryColor", color);
-        localStorage.setItem("color", color);
-      };
-    </script>
-
-    <script type="text/javascript">
-      // const primaryColor = getComputedStyle(document.documentElement)
-      //   .getPropertyValue("--primaryColor")
-      //   .trim();
-
-      const form = document.getElementById("booking");
-      const hourlyRate = 599;
-
-      form.addEventListener("submit", function (e) {
-        e.preventDefault();
-
-        const name = document.getElementById("name").value.trim();
-        const email = document.getElementById("email").value.trim();
-        const mobile = document.getElementById("mobile").value.trim();
-        const hours = parseInt(document.getElementById("hours").value.trim());
-        const task = document.getElementById("description").value.trim();
-        const primaryColor = localStorage.getItem("color");
-
-        if (name.length < 2) {
-          alert("Please enter your full name.");
-          return;
-        }
-
-        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if (!emailPattern.test(email)) {
-          alert("Please enter a valid email address.");
-          return;
-        }
-
-        const mobilePattern = /^[6-9]\d{9}$/;
-        if (!mobilePattern.test(mobile)) {
-          alert("Please enter a valid 10-digit mobile number.");
-          return;
-        }
-
-        if (!hours || hours <= 0) {
-          alert("Please enter valid hours.");
-          return;
-        }
-
-        if (task.length < 5) {
-          alert("Please describe the task.");
-          return;
-        }
-
-        const totalAmount = hourlyRate * hours * 100; // Convert to paise for Razorpay
-
-        const options = {
-          key: key.apiLive, // Replace with your Razorpay key
-          amount: totalAmount,
-          currency: "INR",
-          name: "Venkata Ranjit",
-          description: `Name: ${name},
-          Task: ${task},
-          Hours: ${hours}`,
-          image: "./img/main_photo.jpg",
-          prefill: {
-            name: name,
-            email: email,
-            contact: mobile,
-          },
-          theme: {
-            color: primaryColor,
-          },
-          handler: function (response) {
-            form.reset();
-            priceText.innerText = "0";
-            alert(
-              "Payment Successful!\nPayment ID: " +
-                response.razorpay_payment_id,
-            );
-            // Optionally: Send payment success + user data to your server here
-            // Clear form
-
-            // Reset total price display
-          },
-        };
-
-        const rzp = new Razorpay(options);
-        rzp.open();
-      });
-
-      const hoursInput = document.getElementById("hours");
-      const priceText = document.querySelector(".lm-info-block-value");
-
-      hoursInput.addEventListener("input", function () {
-        const hours = parseInt(hoursInput.value) || 0;
-        const total = hours * hourlyRate;
-        priceText.innerText = total;
-      });
-    </script>
+    <script src="js/redesign.js"></script>
   </body>
 </html>
